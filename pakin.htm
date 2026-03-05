@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to Pakistan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/e/e0/Ali_Mujtaba_WLM2017_FAISAL_MOSQUE_019.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 100vh;
+    }
+
+    .pro-navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, black, dimgray);
+      padding: 15px 40px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: pink;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      position: relative;
+      padding: 6px 10px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-links li a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: pink;
+      transition: width 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      color: pink;
+    }
+
+    .nav-links li a:hover::after {
+      width: 100%;
+    }
+
+    @media (max-width: 768px) {
+      .pro-navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+      }
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.6);
+      color: lightgoldenrodyellow;
+      padding: 40px;
+      max-width: 700px;
+      margin: 100px auto;
+      border-radius: 20px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+
+    .overlay h1 {
+      font-size: 36px;
+      color: pink;
+      margin-bottom: 20px;
+    }
+
+    .overlay p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .overlay a {
+      display: inline-block;
+      margin: 10px;
+      font-size: 18px;
+      color: pink;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    .overlay a:hover {
+      color: lightpink;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="pro-navbar">
+    <div class="logo">Travel Vibes</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="pakin.htm">Pakistan</a></li>
+      <li><a href="Turkey.html">Turkey</a></li>
+      <li><a href="france.html">France</a></li>
+      <li><a href="form.html">Form</a></li>
+      <li><a href="table.html">Info</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="ans.html">Answers</a></li>
+      <li><a href="feed.html">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <div class="overlay">
+    <h1>WELCOME TO PAKISTAN!</h1>
+    <p><strong>
+      Pakistan is home to K2, the second-tallest mountain on Earth.<br>
+      Gwadar Port is one of the deepest seaports in the world.<br>
+      From deserts to glaciers, Pakistan offers every landscape imaginable.<br>
+      Baltoro Glacier is one of the fastest outside the polar regions.<br>
+      Fairy Meadows and Hunza Valley are breathtaking natural wonders.<br>
+      Hingol National Park and Princess of Hope showcase surreal rock formations.
+    </strong></p>
+    <a href="hope.html">Kund Malir</a>
+    <a href="north.html">North Pakistan</a>
+  </div>
+</body>
+</html>

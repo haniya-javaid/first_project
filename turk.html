@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turkey | Travel Vibes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: lightgray;
+    }
+
+    .pro-navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, black, dimgray);
+      padding: 15px 40px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: pink;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      position: relative;
+      padding: 6px 10px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-links li a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: pink;
+      transition: width 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      color: pink;
+    }
+
+    .nav-links li a:hover::after {
+      width: 100%;
+    }
+
+    @media (max-width: 768px) {
+      .pro-navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+      }
+    }
+
+    .gallery {
+      max-width: 1000px;
+      margin: 60px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      text-align: center;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      box-shadow: 0 0 40px gold;
+    }
+
+    .caption {
+      margin-top: 10px;
+      font-weight: bold;
+      color: black;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid pink;
+      margin: 40px auto;
+      width: 80%;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="pro-navbar">
+    <div class="logo">Travel Vibes</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="pakin.htm">Pakistan</a></li>
+      <li><a href="Turkey.html">Turkey</a></li>
+      <li><a href="france.html">France</a></li>
+      <li><a href="form.html">Form</a></li>
+      <li><a href="table.html">Info</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="ans.html">Answers</a></li>
+      <li><a href="feed.html">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <div class="gallery">
+    <div>
+      <img src="https://clickstay.s3-eu-west-1.amazonaws.com/images/blog/post/o-TURKEY-COUNTRY-facebook.jpg">
+      <div class="caption">Hagia Sophia</div>
+    </div>
+    <div>
+      <img src="https://highlands-travel.com/wp-content/uploads/2017/09/turkey-country-wallpaper-2.jpg">
+      <div class="caption">Hagia Sophia</div>
+    </div>
+    <div>
+      <img src="https://cdn.carwiz.rent/public/2019-07/blue_mosque_15db837b846c60.jpg">
+      <div class="caption">Blue Mosque</div>
+    </div>
+    <div>
+      <img src="https://cdn-imgix.headout.com/media/images/0bc7bfc5d039409e94b0fc256ca3008d-25579-istanbul-combo-topkapi-palace--hagia-sophia---blue-mosque-02.jpg">
+      <div class="caption">Blue Mosque</div>
+    </div>
+    <div>
+      <img src="https://cdn-imgix.headout.com/media/images/ab8e68378cb7254b4ea91aef4bf707d4-This%20is%20a%20Photograph%20of%20Safety%20Measures%20in%20Place.jpg">
+      <div class="caption">Cappadocia</div>
+    </div>
+    <div>
+      <img src="https://mrshuttle.com/wp-content/uploads/2021/04/Hot-air-balloon-flying-over-spectacular-Cappadocia-Girls-watching-hot-air-balloon-at-the-hill-of-Cappadocia.jpg">
+      <div class="caption">Cappadocia</div>
+    </div>
+    <div>
+      <img src="https://www.bosphorustour.com/Bosphorus-Guide/istanbul-bosphorus-66.jpg">
+      <div class="caption">Bosphorus Bridge</div>
+    </div>
+    <div>
+      <img src="https://cdnuploads.aa.com.tr/uploads/Contents/2016/08/26/thumbs_b_c_11ee27217a03d4203f843acbb9d503b3.jpg">
+      <div class="caption">Bosphorus Bridge</div>
+    </div>
+  </div>
+</body>
+</html>

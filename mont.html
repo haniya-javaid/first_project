@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mont Saint-Michel | Travel Vibes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: darkgray;
+    }
+
+    .pro-navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, black, dimgray);
+      padding: 15px 40px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: pink;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      position: relative;
+      padding: 6px 10px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-links li a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: pink;
+      transition: width 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      color: pink;
+    }
+
+    .nav-links li a:hover::after {
+      width: 100%;
+    }
+
+    @media (max-width: 768px) {
+      .pro-navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+      }
+    }
+
+    .gallery {
+      max-width: 1200px;
+      margin: 60px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      text-align: center;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      box-shadow: 0 0 40px gold;
+    }
+
+    .intro {
+      text-align: center;
+      margin: 40px auto;
+      max-width: 800px;
+      font-size: 18px;
+      color: black;
+      font-weight: bold;
+    }
+
+    .marquee {
+      color: rgb(30, 56, 56);
+      font-size: 22px;
+      font-weight: bold;
+      margin-top: 30px;
+    }
+
+    .links {
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    .links a {
+      font-size: 20px;
+      margin: 10px;
+      color: pink;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    .links a:hover {
+      color: lightpink;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="pro-navbar">
+    <div class="logo">Travel Vibes</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="pakin.htm">Pakistan</a></li>
+      <li><a href="Turkey.html">Turkey</a></li>
+      <li><a href="france.html">France</a></li>
+      <li><a href="form.html">Form</a></li>
+      <li><a href="table.html">Info</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="ans.html">Answers</a></li>
+      <li><a href="feed.html">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <marquee class="marquee" direction="right">MONT SAINT MICHEL</marquee>
+
+  <div class="intro">
+    Mont Saint-Michel is one of the most magical and iconic places in France — a tiny island commune with a stunning medieval abbey rising above the sea, located in Normandy.
+  </div>
+
+  <div class="gallery">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/1200px-Mont-Saint-Michel_vu_du_ciel.jpg">
+    <img src="https://en.normandie-tourisme.fr/app/uploads/2020/01/8118-Mont-Saint-Michel-couleur-dautomne-%C2%A9-DaLiu-Shutterstock.com-%C2%A9-DaLiu-Shutterstock.com_.jpg">
+    <img src="https://www.visit-lorient-brittany.com/uploads/sites/5/2019/06/eclairage-sur-le-mont-de-nuit.jpg">
+    <img src="https://www.ot-montsaintmichel.com/en/wp-content/uploads/sites/2/2020/04/Mont-Saint-Michel_village_nuit_seul_couple_privileges_Jim-Prod-13.jpg">
+  </div>
+
+  <div class="links">
+    <a href="tower.html">Eiffel Tower</a>
+    <a href="disney.html">Disney Land</a>
+  </div>
+</body>
+</html>

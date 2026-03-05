@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eiffel Tower | Travel Vibes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: darkgray;
+    }
+
+    .pro-navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, black, dimgray);
+      padding: 15px 40px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: pink;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      position: relative;
+      padding: 6px 10px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-links li a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: pink;
+      transition: width 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      color: pink;
+    }
+
+    .nav-links li a:hover::after {
+      width: 100%;
+    }
+
+    @media (max-width: 768px) {
+      .pro-navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+      }
+    }
+
+    .glow-hover:hover {
+      box-shadow: 0 0 50px gold;
+      transition: ease-in-out;
+    }
+
+    .content {
+      max-width: 1000px;
+      margin: 60px auto;
+      text-align: center;
+      color: black;
+    }
+
+    .content p {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .timeline {
+      text-align: left;
+      max-width: 600px;
+      margin: 30px auto;
+      font-size: 16px;
+    }
+
+    .links {
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    .links a {
+      font-size: 20px;
+      margin: 10px;
+      color: pink;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    .links a:hover {
+      color: lightpink;
+    }
+
+    .marquee {
+      color: rgb(30, 56, 56);
+      font-size: 22px;
+      font-weight: bold;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="pro-navbar">
+    <div class="logo">Travel Vibes</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="pakin.htm">Pakistan</a></li>
+      <li><a href="Turkey.html">Turkey</a></li>
+      <li><a href="france.html">France</a></li>
+      <li><a href="form.html">Form</a></li>
+      <li><a href="table.html">Info</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="ans.html">Answers</a></li>
+      <li><a href="feed.html">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <marquee class="marquee" direction="right">EIFFEL TOWER</marquee>
+
+  <div class="content">
+    <p>
+      The Eiffel Tower is the powerful symbol of Paris and France, and has been a popular tourist attraction since its construction. It almost went by a different name, and has always been a privileged witness of lovers who declare their love. There’s even a hidden apartment at the very top!
+    </p>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL08j-A0CzZioP614-vLZpFST4LCMuw-EnsA&s" class="glow-hover" width="600">
+    <pre><i>First floor completed: April 1, 1888.</i></pre>
+
+    <div class="timeline">
+      <ul>
+        <li><strong>January 28, 1887:</strong> Construction begins</li>
+        <li><strong>April 1, 1888:</strong> First floor completed</li>
+        <li><strong>August 14, 1888:</strong> Second floor completed</li>
+        <li><strong>March 31, 1889:</strong> Top and final assembly completed</li>
+      </ul>
+    </div>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQLHNHpm1IaP75OjPpVcqQhHF1vVy8w_4ZlA&s" class="glow-hover" width="400">
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTStGsjz-Q4oykEZC5pUuarkFmGThAHnrwvZw&s" class="glow-hover" width="400">
+
+    <p><strong>These are beautiful day views of the Eiffel Tower. Click below to see the night view!</strong></p>
+  </div>
+
+  <div class="links">
+    <a href="night.html">Click to see night view</a>
+    <a href="mont.html">Mont Saint Michel</a>
+    <a href="disney.html">Disney Land</a>
+  </div>
+</body>
+</html>

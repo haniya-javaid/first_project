@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz | Travel Vibes</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet">
+
+  <script>
+    function checkAns() {
+      let score = 0;
+      if (document.getElementById("q1_correct").checked) score++;
+      if (document.getElementById("q2_correct").checked) score++;
+      if (document.getElementById("q3_correct").checked) score++;
+      if (document.getElementById("q4_correct").checked) score++;
+      if (document.getElementById("q5_correct").checked) score++;
+      alert('🤞🏻 You scored ' + score + ' out of 5!');
+      return false;
+    }
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: lightgray;
+    }
+
+    .pro-navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg, black, dimgray);
+      padding: 15px 40px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: pink;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      position: relative;
+      padding: 6px 10px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-links li a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: pink;
+      transition: width 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      color: pink;
+    }
+
+    .nav-links li a:hover::after {
+      width: 100%;
+    }
+
+    @media (max-width: 768px) {
+      .pro-navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+      }
+    }
+
+    .quiz-box {
+      max-width: 600px;
+      margin: 60px auto;
+      background: linear-gradient(145deg, black, dimgray);
+      color: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    }
+
+    .quiz-box h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: pink;
+    }
+
+    .quiz-box p {
+      margin-top: 20px;
+      font-weight: 500;
+    }
+
+    .quiz-box input[type="radio"] {
+      margin: 8px;
+      accent-color: pink;
+    }
+
+    .quiz-box hr {
+      border: none;
+      border-top: 1px solid lightpink;
+      margin: 20px 0;
+    }
+
+    .quiz-box button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background-color: pink;
+      color: black;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 25px;
+      transition: background-color 0.3s ease;
+    }
+
+    .quiz-box button:hover {
+      background-color: lightpink;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="pro-navbar">
+    <div class="logo">Travel Vibes</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="pakin.htm">Pakistan</a></li>
+      <li><a href="Turkey.html">Turkey</a></li>
+      <li><a href="france.html">France</a></li>
+      <li><a href="form.html">Form</a></li>
+      <li><a href="table.html">Info</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="ans.html">Answers</a></li>
+      <li><a href="feed.html">Feedback</a></li>
+    </ul>
+  </nav>
+
+ 
+  <form class="quiz-box" action="ans.html" method="get" onsubmit="return checkAns()">
+    <h2>World Culture Quiz</h2>
+
+    <p>1. What is the capital of France?</p>
+    <input type="radio" name="q1" value="Paris" id="q1_correct"> Paris<br>
+    <input type="radio" name="q1" value="Rome"> Rome<br>
+    <input type="radio" name="q1" value="Berlin"> Berlin<br>
+    <hr>
+
+    <p>2. Which country is famous for sushi?</p>
+    <input type="radio" name="q2" value="Japan" id="q2_correct"> Japan<br>
+    <input type="radio" name="q2" value="Italy"> Italy<br>
+    <input type="radio" name="q2" value="Brazil"> Brazil<br>
+    <hr>
+
+    <p>3. Rome is the capital of :</p>
+    <input type="radio" name="q3" value="France"> France<br>
+    <input type="radio" name="q3" value="Russia"> Russia<br>
+    <input type="radio" name="q3" value="Italy" id="q3_correct"> Italy<br>
+    <hr>
+
+    <p>4. Where did the Olympic Games originate?</p>
+    <input type="radio" name="q4" value="rome"> Rome<br>
+    <input type="radio" name="q4" value="athens" id="q4_correct"> Athens<br>
+    <input type="radio" name="q4" value="paris"> Paris<br>
+    <hr>
+
+    <p>5. National animal of China?</p>
+    <input type="radio" name="q5" value="Tiger"> Tiger<br>
+    <input type="radio" name="q5" value="panda" id="q5_correct"> Panda<br>
+    <input type="radio" name="q5" value="dragon"> Dragon<br>
+    <hr>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

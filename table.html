@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Country Info | Travel Vibes</title>
+   <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet">
+   <style>
+     body {
+       margin: 0;
+       font-family: 'Segoe UI', sans-serif;
+       background-color: lightgray;
+     }
+
+     .pro-navbar {
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       background: linear-gradient(90deg, black, dimgray);
+       padding: 15px 40px;
+       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+       position: sticky;
+       top: 0;
+       z-index: 1000;
+     }
+
+     .logo {
+       color: pink;
+       font-size: 24px;
+       font-weight: bold;
+       letter-spacing: 1px;
+     }
+
+     .nav-links {
+       list-style: none;
+       display: flex;
+       gap: 25px;
+       margin: 0;
+       padding: 0;
+     }
+
+     .nav-links li a {
+       color: white;
+       text-decoration: none;
+       font-size: 16px;
+       font-weight: 500;
+       position: relative;
+       padding: 6px 10px;
+       transition: all 0.3s ease;
+     }
+
+     .nav-links li a::after {
+       content: "";
+       position: absolute;
+       bottom: 0;
+       left: 0;
+       width: 0%;
+       height: 2px;
+       background-color: pink;
+       transition: width 0.3s ease;
+     }
+
+     .nav-links li a:hover {
+       color: pink;
+     }
+
+     .nav-links li a:hover::after {
+       width: 100%;
+     }
+
+     @media (max-width: 768px) {
+       .pro-navbar {
+         flex-direction: column;
+         align-items: flex-start;
+       }
+
+       .nav-links {
+         flex-direction: column;
+         gap: 15px;
+         margin-top: 10px;
+       }
+     }
+
+     .country-table {
+       width: 90%;
+       margin: 50px auto;
+       border-collapse: collapse;
+       font-size: 16px;
+       box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+       border-radius: 10px;
+       overflow: hidden;
+       background: linear-gradient(145deg, black, dimgray);
+       color: white;
+     }
+
+     .country-table th {
+       background-color: pink;
+       color: black;
+       padding: 15px;
+       text-transform: uppercase;
+       font-weight: bold;
+     }
+
+     .country-table td {
+       padding: 15px;
+       text-align: center;
+       border-bottom: 1px solid lightpink;
+     }
+
+     .country-table img {
+       border-radius: 8px;
+       box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+     }
+   </style>
+</head>
+
+<body>
+   <nav class="pro-navbar">
+      <div class="logo">Travel Vibes</div>
+      <ul class="nav-links">
+         <li><a href="home.html">Home</a></li>
+         <li><a href="pakin.htm">Pakistan</a></li>
+         <li><a href="Turkey.html">Turkey</a></li>
+         <li><a href="france.html">France</a></li>
+         <li><a href="form.html">Form</a></li>
+         <li><a href="table.html">Info</a></li>
+         <li><a href="quiz.html">Quiz</a></li>
+         <li><a href="ans.html">Answers</a></li>
+         <li><a href="feed.html">Feedback</a></li>
+      </ul>
+   </nav>
+
+   <table class="country-table">
+      <tr>
+         <th>Country Name</th>
+         <th>Capital</th>
+         <th>Leader</th>
+         <th>Flag</th>
+         <th>National flower</th>
+      </tr>
+      <tr>
+         <td>Pakistan</td>
+         <td>Islamabad</td>
+         <td>Shehbaz Sharif</td>
+         <td><img src="https://parepjeddah.b-cdn.net/wp-content/uploads/2020/09/pakistan-flag.jpg" style="max-width: 80px;"></td>
+         <td><img src="https://live.staticflickr.com/1055/1473992295_60b831f991_b.jpg" style="max-width: 80px;"></td>
+      </tr>
+      <tr>
+         <td>Turkey</td>
+         <td>Ankara</td>
+         <td>Tayyip Erdoğan</td>
+         <td><img src="https://cdn.pixabay.com/photo/2013/11/28/09/51/turkey-219694_1280.jpg" style="max-width: 80px;"></td>
+         <td><img src="https://idsb.tmgrup.com.tr/2015/04/09/GenelBuyuk/1428598495160_rs.jpg" style="max-width: 80px;"></td>
+      </tr>
+      <tr>
+         <td>France</td>
+         <td>Paris</td>
+         <td>François Bayrou</td>
+         <td><img src="https://franceintheus.org/local/cache-vignettes/L360xH238/frenchflag-467ab.jpg?1742407719" style="max-width: 80px;"></td>
+         <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6VCmI1dEzkTvZNfRg49Z0_Y55wDSUHqDDEQ&s" style="max-width: 80px;"></td>
+      </tr>
+      <tr>
+         <td>Italy</td>
+         <td>Rome</td>
+         <td>Giorgia Meloni</td>
+         <td><img src="https://www.nationalflags.shop/WebRoot/vilkasfi01/Shops/2014080403/53E6/2F59/AA2F/DADE/1053/0A28/100B/0424/italian-flag-waving.jpg" style="max-width: 80px;"></td>
+         <td><img src="https://www.newswire.com.pk/wp-content/uploads/2023/03/r-4.jpg" style="max-width: 80px;"></td>
+      </tr>
+      <tr>
+         <td>Germany</td>
+         <td>Berlin</td>
+         <td>Friedrich Merz</td>
+         <td><img src="https://images.unsplash.com/photo-1663493955721-110e7e1ae36c?fm=jpg&q=60&w=3000" style="max-width: 80px;"></td>
+         <td><img src="https://gosharpener.com/content/uploads/photos/2024/11/sngine_5cd7c5e3a1a9f6610056860f65440b73.jpg" style="max-width: 80px;"></td>
+      </tr>
+      <tr>
+         <td>Russia</td>
+         <td>Moscow</td>
+         <td>Mikhail Mishustin</td>
+         <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbTVWDcto3Uo24o68f_NfYzj2BgRdsMDLnxg&s" style="max-width: 80px;"></td>
+         <td><img src="https://blog.russianflora.com/wp-content/uploads/2019/03/Depositphotos_6109059_m-2015.jpg" style="max-width: 80px;"></td>
+      </tr>
+      <tr>
+         <td>Spain</td>
+         <td>Madrid</td>
+         <td>Pedro Sánchez</td>
+         <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp6JXMET3m-QNE5qRuEiR5OCq6v_5hn3TIwA&s" style="max-width: 80px;"></td>
+         <td><img src="https://www.jardineriaon.com/wp-content/uploads/2024/02/flores-nacionales-clavel.jpg" style="max-width: 80px;"></td>
+      </tr>
+   </table>
+</body>
+</html>
