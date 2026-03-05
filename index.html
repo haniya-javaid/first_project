@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home</title>
+
+  <script>
+    function validateForm() {
+      let name = document.getElementById('name').value;
+      let fatherName = document.getElementById('fathername').value;
+      let email = document.getElementById('email').value;
+      let password = document.getElementById('password').value;
+      let number = document.getElementById('number').value;
+
+      let emailPattern = /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i;
+
+      if (name.length < 3) {
+        alert("Name must be at least 3 characters.");
+        return false;
+      }
+
+      if (fatherName === "") {
+        alert("Father name cannot be empty.");
+        return false;
+      }
+
+      if (!emailPattern.test(email)) {
+        alert("Invalid email format.");
+        return false;
+      }
+
+      if (password.length < 5) {
+        alert("Password must be at least 5 characters.");
+        return false;
+      }
+
+      if (number.length !== 11) {
+        alert("Phone number must be exactly 11 digits.");
+        return false;
+      }
+
+      if (
+        !document.getElementById('france').checked &&
+        !document.getElementById('turkey').checked &&
+        !document.getElementById('pakistan').checked &&
+        !document.getElementById('italy').checked &&
+        !document.getElementById('germany').checked &&
+        !document.getElementById('other').checked
+      ) {
+        alert("Please select at least one country.");
+        return false;
+      }
+      return true;
+    }
+  </script>
+</head>
+
+<body style="background-color: darkgray; margin: 0; background-image: url('https://plus.unsplash.com/premium_photo-1669748156838-33fda144e8dd?fm=jpg&q=60&w=3000'); background-size: cover; background-repeat: no-repeat; background-position: center;">
+  <nav class="pro-navbar">
+  <div class="logo">Travel Vibes</div>
+  <ul class="nav-links">
+   
+    <li><a href="home.html">Home</a></li>
+    <li><a href="pakin.htm">Pakistan</a></li>
+    <li><a href="Turkey.html">Turkey</a></li>
+    <li><a href="france.html">France</a></li>
+    <li><a href="form.html">Form</a></li>
+    <li><a href="table.html">Info</a></li>
+    <li><a href="quiz.html">Quiz</a></li>
+    <li><a href="ans.html">Answers</a></li>
+    <li><a href="feed.html">Feedback</a></li>
+  </ul>
+</nav>
+
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #e2d3d3;
+  }
+
+  .pro-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #1f1f1f, #3f3f3f);
+    padding: 15px 40px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    position: sticky;
+    top: 0;
+    
+  }
+
+  .logo {
+    color: #ffcbcb;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-links li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    position: relative;
+    padding: 6px 10px;
+    transition: all 0.3s ease;
+  }
+
+  .nav-links li a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #ffcbcb;
+    transition: width 0.3s ease;
+  }
+
+  .nav-links li a:hover {
+    color: #ffcbcb;
+  }
+
+  .nav-links li a:hover::after {
+    width: 100%;
+  }
+  @media (max-width: 768px) {
+    .pro-navbar {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .nav-links {
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 10px;
+    }
+  }
+</style>
+
+  
+
+  <br><br><br>
+  <form action="funbox.html" method="get"  onsubmit="return validateForm()">
+    <table border="1" align="center">
+      <tr>
+        <td colspan="2"><b>Basic Information</b></td>
+      </tr>
+      <tr>
+        <td><label for="name"><b>Name</b></label></td>
+        <td><input type="text"  size="40%" id="name" placeholder="Enter your name"></td>
+      </tr>
+      <tr>
+        <td><label for="fathername"><b>Father Name</b></label></td>
+        <td><input type="text" id="fathername" size="40%" placeholder="Enter your father name"></td>
+      </tr>
+      <tr>
+        <td><label for="email"><b>Email</b></label></td>
+        <td><input type="email" id="email" size="40%" placeholder="Email"></td>
+      </tr>
+      <tr>
+        <td><label for="password"><b>Password</b></label></td>
+        <td><input type="password" id="password" size="40%" placeholder="Password"></td>
+      </tr>
+      <tr>
+        <td><label for="number"><b>Contact Number</b></label></td>
+        <td><input type="text" id="number" size="40%" placeholder="Enter number"></td>
+      </tr>
+      <tr>
+        <td><h3>Choose your country</h3></td>
+        <td>
+          <input type="checkbox" id="france"><label for="france">France</label><br>
+          <input type="checkbox" id="turkey"><label for="turkey">Turkey</label><br>
+          <input type="checkbox" id="pakistan"><label for="pakistan">Pakistan</label><br>
+          <input type="checkbox" id="italy"><label for="italy">Italy</label><br>
+          <input type="checkbox" id="germany"><label for="germany">Germany</label><br>
+          <input type="checkbox" id="other"><label for="other">Other</label><br>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <button type="submit">Submit</button>
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
